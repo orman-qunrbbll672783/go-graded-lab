@@ -1,5 +1,5 @@
 // Orman Gurbanli 251ADB255
-// Resources used: Claude (Anthropic AI, used in Chrome), which wrote the functions (conversation link: to be added); lab instructions, section 6 (WaitGroup, strings, strconv). Details in comments where used.
+// Resources used: Claude (Anthropic AI, used in Chrome), which wrote the functions, conversation link: https://claude.ai/chat/d6eef897-3c81-4f32-b55a-39db68d0c849 ; lab instructions, section 6 (WaitGroup, strings, strconv). Details in comments where used.
 
 package main
 
